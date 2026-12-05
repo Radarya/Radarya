@@ -1,24 +1,141 @@
-# 💫 About Me:
-## 👋 Hi, I'm Radithya Aydin Aryasatya<br><br>A student developer who loves turning logic into interactive interfaces. <br><br>* 🇮🇩 Crafting web projects from Indonesia<br>* 🛠️ Currently expanding my skills into Full-Stack development<br>* 📧 Drop me an email at: [raadarya@proton.me](mailto:raadarya@proton.me)<br>* 🖥️  See my portfolio at: [My Portfolio](https://github.com/Radarya)
 
+<div align="center">
 
-## 🌐 Socials:
-[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/pakeknanya_xy) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/radithya-aydin-aryasatya-6a132327b) 
+# Hi, I'm Radithya Aydin Aryasatya
 
-# 💻 Tech Stack:
-![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![PHP](https://img.shields.io/badge/php-%23777BB4.svg?style=for-the-badge&logo=php&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![Google Cloud](https://img.shields.io/badge/GoogleCloud-%234285F4.svg?style=for-the-badge&logo=google-cloud&logoColor=white) ![Firebase](https://img.shields.io/badge/firebase-%23039BE5.svg?style=for-the-badge&logo=firebase) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![Firebase](https://img.shields.io/badge/firebase-a08021?style=for-the-badge&logo=firebase&logoColor=ffcd34) ![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white) ![Adobe After Effects](https://img.shields.io/badge/Adobe%20After%20Effects-9999FF.svg?style=for-the-badge&logo=Adobe%20After%20Effects&logoColor=white) ![Adobe](https://img.shields.io/badge/adobe-%23FF0000.svg?style=for-the-badge&logo=adobe&logoColor=white) ![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=for-the-badge&logo=Canva&logoColor=white) ![Adobe Premiere Pro](https://img.shields.io/badge/Adobe%20Premiere%20Pro-9999FF.svg?style=for-the-badge&logo=Adobe%20Premiere%20Pro&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.shion.dev/api?username=Radarya&theme=github_dark&hide_border=false&include_all_commits=true&count_private=false)<br/>
-![](https://streak-stats.demolab.com/?user=Radarya&theme=github_dark&hide_border=false)<br/>
-![](https://github-readme-stats.shion.dev/api/top-langs/?username=Radarya&theme=github_dark&hide_border=false&include_all_commits=true&count_private=false&layout=compact)
+### Student Developer | Aspiring Software Engineer
 
-## 🏆 GitHub Trophies
-![](https://github-profile-trophy.vercel.app/?username=Radarya&theme=github_dark&no-frame=false&no-bg=false&margin-w=4)
+Building, Learning & Exploring Technology.
 
-### ✍️ Random Dev Quote
-![](https://quotes-github-readme.vercel.app/api?type=vetical&theme=dark)
+<img src="https://komarev.com/ghpvc/?username=Radarya&style=flat-square&color=blue" alt="Profile Views"/>
+
+</div>
 
 ---
-[![](https://komarev.com/ghpvc/?username=Radarya&icon=3&color=13)](https://visitcount.itsvg.in)
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+## About Me
+
+I'm a high school student interested in software development, problem-solving, and exploring how technology works.
+
+My journey started with digital creativity, from video editing and content creation to web development, and gradually evolved into software engineering.
+
+- Currently exploring software development and programming fundamentals.
+- Interested in web development, embedded systems, and artificial intelligence.
+- Enjoy building projects and learning through experimentation.
+- Based in Indonesia.
+
+## Featured Projects
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### KoinKita
+
+A financial literacy learning platform designed to make financial education more interactive.
+
+**Role:** Solo Developer
+
+[View Repository](https://github.com/Radarya/KoinKita)
+
+</td>
+<td width="50%" valign="top">
+
+### PATRIOT-AD
+
+An integrated hardware and software project combining embedded systems with web-based monitoring.
+
+**Role:** Team Leader / Project Lead
+
+[View Repository](https://github.com/yANDEree3/PATRIOT-AD)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### Onslaught-Arc
+
+A collaborative game development project created for COMPFEST Game Jam 2026.
+
+**Role:** Team Member / Developer
+
+[View Repository](https://github.com/yANDEree3/Onslaught-Arc)
+
+[Play Game](https://onslaughtarc.vercel.app/)
+
+</td>
+<td width="50%" valign="top">
+
+### More Coming Soon
+
+Continuously learning, experimenting, and working on new ideas.
+
+</td>
+</tr>
+</table>
+
+## Tech Stack
+
+### Programming Languages
+
+<p>
+<img src="https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white"/>
+<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
+<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black"/>
+<img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white"/>
+<img src="https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white"/>
+</p>
+
+### Web & Database
+
+<p>
+<img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white"/>
+<img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white"/>
+<img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white"/>
+</p>
+
+### Tools & Technologies
+
+<p>
+<img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white"/>
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
+<img src="https://img.shields.io/badge/Godot-478CBF?style=for-the-badge&logo=godotengine&logoColor=white"/>
+<img src="https://img.shields.io/badge/Embedded_Systems-333333?style=for-the-badge"/>
+</p>
+
+## GitHub Statistics
+
+<div align="center">
+
+<img width="49%" src="https://github-readme-stats.shion.dev/api?username=Radarya&theme=github_dark&hide_border=true&show_icons=true"/>
+
+<img width="49%" src="https://github-readme-stats.shion.dev/api/top-langs/?username=Radarya&theme=github_dark&hide_border=true&layout=compact"/>
+
+</div>
+
+## Connect With Me
+
+<div align="center">
+
+<a href="https://linkedin.com/in/radithya-aydin-aryasatya-6a132327b">
+<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+</a>
+
+<a href="mailto:raadarya@proton.me">
+<img src="https://img.shields.io/badge/Email-555555?style=for-the-badge&logo=protonmail&logoColor=white"/>
+</a>
+
+<a href="https://instagram.com/pakeknanya_xy">
+<img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white"/>
+</a>
+
+</div>
+
+---
+
+<div align="center">
+
+**Building, Learning & Exploring Technology.**
+
+</div>
