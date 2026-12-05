@@ -3,7 +3,7 @@
 
 # Hi, I'm Radithya Aydin Aryasatya
 
-### Student Developer | Aspiring Software Engineer
+### Student Developer | Building, Learning & Exploring Technology
 
 Building, Learning & Exploring Technology.
 
